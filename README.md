@@ -1,4 +1,4 @@
-# Hi there, I'm Sachin Ananthakrishna 👋:
+# Hi there, I'm Sachin Ananthakrishna 👋
 I'm an Information Science and Engineering student passionate about application development, mobile technologies, AI and cybersecurity.<br><br>I enjoy building practical applications, exploring new technologies, and solving real-world problems through code. I have experience working with Flutter, Dart, Python, Java, web technologies and databases.<br><br>I'm always looking to learn, collaborate, and build something meaningful.
 
 
