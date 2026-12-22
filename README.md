@@ -26,9 +26,3 @@ I'm an Information Science and Engineering student passionate about application 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/sachinananthakrishna?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode Stats">
 </p>
-
-## ✨ Quote
-
-> A beautiful life needs the right choice to change the destiny
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
