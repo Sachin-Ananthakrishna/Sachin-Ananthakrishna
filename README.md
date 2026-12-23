@@ -7,6 +7,19 @@ I'm an Information Science and Engineering student passionate about application 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/sachinananthakrishna)
 
 
+## 🚀 Featured Projects
+
+A selection of projects I've worked on, focusing on mobile application development, AI-driven systems and web development.
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **[Personalized Destination Tracking and Alerting for Public Transport](https://github.com/Sachin-Ananthakrishna/qr-transit-alert)** | A public transport tracking and alerting system using QR ticketing and real-time GPS to help passengers avoid missing their destinations. | Flutter, Dart, Firebase, GPS, OpenStreetMap |
+| **[RAMDA – Multi-Agent Entrepreneurship Decision AI](https://github.com/Sachin-Ananthakrishna/multi-agent-entrepreneurship-decision-ai)** | An AI-driven decision support system that evaluates business opportunities through multi-agent analysis, predictive models, and risk assessment. | Python, Machine Learning, SHAP, Monte Carlo |
+| **[ISE Granthalaya](https://github.com/Sachin-Ananthakrishna/ise-granthalaya)** | A digital library management platform developed to streamline library operations and provide easy access to academic resources. | PHP, MySQL, HTML, CSS, JavaScript |
+| **[CodeChef Website – Sentia 2026](https://github.com/Sentia-26-Code-Chef/v0-code-chef-website)** | A website developed for the CodeChef student chapter event, Sentia 2026. | Web Technologies |
+
+
+
 # 💻 Tech Stack:
 
 ### 👨‍💻 Programming Languages
